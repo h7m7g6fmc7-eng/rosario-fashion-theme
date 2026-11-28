@@ -14,9 +14,9 @@ Meta de negocio: llegar a **$1,000 al día** en ventas online.
 ## La tienda en Shopify
 | Qué | Dónde |
 |---|---|
-| Tema nuevo (rediseño, listo para publicar) | "Rosario Fashion — Rodeo de noche (listo para publicar)" (189925916771) |
-| Vista previa del rediseño | https://02rf4v-cq.myshopify.com/?preview_theme_id=189925916771 |
-| Tema en vivo hasta que se publique el nuevo | "Rosario Fashion — Portada tienda (estilo JW PEI)" (189884137571) |
+| Tema nuevo "Boutique limpia" (listo para publicar) | "Rosario Fashion — Boutique limpia" (190070227043) |
+| Vista previa | https://02rf4v-cq.myshopify.com/?preview_theme_id=190070227043 |
+| Tema en vivo hasta que se publique el nuevo | "Rosario Fashion — Rodeo de noche" (189925916771) |
 | Página para anuncios | /pages/holiday-rodeo (oculta hasta aprobación) |
 | Tema borrador viejo (no usar) | "Rosario Fashion — Black Friday (borrador)" (189868179555) |
 | Creativos (fotos y videos) | Shopify → Contenido → Archivos |
